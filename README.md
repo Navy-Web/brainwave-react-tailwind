@@ -1,12 +1,32 @@
-# React + Vite
+# brainwave-react-tailwind
+A modern, responsive AI chat application built with React and Tailwind CSS 
+Explore the possibilities of AI chatting and boost your productivity with Brainwave.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+---
 
-Currently, two official plugins are available:
+## 🚀 Features
+- Fully responsive layout for all screen sizes  
+- Modern UI/UX design using **Tailwind CSS**  
+- Gradient headings, interactive buttons, and animated hero section  
+- Modular React components for easy customization  
+- Company logos and notifications integrated in the hero section  
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## 🛠 Tech Stack
+- **React JS** – Frontend framework  
+- **Tailwind CSS** – Utility-first CSS framework  
+- **Vite** – Fast development build tool  
+- **React Just Parallax** – For scroll animations  
+- **Other tools** – Framer Motion (optional), Hero icons  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 📦 Installation
+Clone the repository and install dependencies:
+
+```bash
+git clone  https://github.com/Navy-Web/brainwave-react-tailwind.git
+cd brainwave-react-tailwind
+npm install
+npm run dev
